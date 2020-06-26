@@ -1,0 +1,1 @@
+![Interface do software](https://i.ibb.co/svwpJdZ/image.png)
